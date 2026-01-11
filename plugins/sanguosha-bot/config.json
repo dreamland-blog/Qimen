@@ -1,0 +1,13 @@
+{
+    "device": "emulator-5554",
+    "tasks": [
+        "checkin",
+        "tree",
+        "rewards"
+    ],
+    "templates": {
+        "btn_checkin": "assets/sanguosha/btn_checkin.png",
+        "tree_bubble": "assets/sanguosha/tree_bubble.png",
+        "btn_collect": "assets/sanguosha/btn_collect.png"
+    }
+}

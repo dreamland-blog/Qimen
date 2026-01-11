@@ -1,0 +1,9 @@
+[package]
+name = "sanguosha-bot"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+qimen-core = { path = "../../crates/qimen-core" }
+qimen-protocol = { path = "../../crates/qimen-protocol" }
+anyhow = { workspace = true }

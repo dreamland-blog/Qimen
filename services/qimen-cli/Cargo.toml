@@ -1,0 +1,8 @@
+[package]
+name = "qimen-cli"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sanguosha-bot = { path = "../../plugins/sanguosha-bot" }
+anyhow = { workspace = true }
